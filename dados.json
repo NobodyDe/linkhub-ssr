@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Henrique",
+    "imgURL": "https://avatars.githubusercontent.com/u/129473274?v=4",
+    "description": "Engenheiro de software apaixonado em desenvolver soluções práticas e escalaveis, conheça o meu trabalho 🚀",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "Whatsap": "https://web.whatsapp.com",
+      "Youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#7E7E7E"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Pietro",
+    "imgURL": "https://avatars.githubusercontent.com/u/6692364?v=4",
+    "description": "Suporte Técnico ",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#725194"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Valentina",
+    "imgURL": "https://avatars.githubusercontent.com/u/40574092?v=4",
+    "description": "Desenvolvedor(a) Full Stack focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#51BF6F"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Beatriz",
+    "imgURL": "https://avatars.githubusercontent.com/u/3045979?v=4",
+    "description": "Mobile Developer (Android/iOS) focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#5F4206"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Helena",
+    "imgURL": "https://avatars.githubusercontent.com/u/63901932?v=4",
+    "description": "DevOps Engineer focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#8B97AB"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Karen",
+    "imgURL": "https://avatars.githubusercontent.com/u/64878307?v=4",
+    "description": "SRE (Site Reliability Engineer) focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#24EC03"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Thiago",
+    "imgURL": "https://avatars.githubusercontent.com/u/46215218?v=4",
+    "description": "Desenvolvedor(a) Full Stack focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#EF3456"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Gabriela",
+    "imgURL": "https://avatars.githubusercontent.com/u/16933354?v=4",
+    "description": "DevOps Engineer focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#0B2D5E"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Nicolas",
+    "imgURL": "https://avatars.githubusercontent.com/u/40097010?v=4",
+    "description": "Desenvolvedor(a) Front-end focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#9010C6"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Felipe",
+    "imgURL": "https://avatars.githubusercontent.com/u/100462952?v=4",
+    "description": "Desenvolvedor(a) Full Stack focado(a) em construir produtos digitais escaláveis e com boa experiência para o usuário.",
+    "links": {
+      "linkedin": "https://www.linkedin.com/feed/",
+      "whatsap": "https://web.whatsapp.com",
+      "youtube": "https://www.youtube.com"
+    },
+    "options": {
+      "color": "#32529C"
+    }
+  }
+]
